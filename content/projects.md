@@ -25,19 +25,7 @@ in a former life.
   conformance tests. Started as a fork of [niri](https://github.com/YaLTeR/niri).
 
 - **[mu-crew](https://github.com/mu-crew)** — A persistent crew of pi agents
-  across all my machines:
-  - [mu](https://github.com/mu-crew/mu) — the control plane: agents in tmux
-    panes, a task DAG, review gates, delegated checks.
-  - [murmur](https://github.com/mu-crew/murmur) — agent state across every
-    machine, in one tmux HUD.
-  - [mule](https://github.com/mu-crew/mule) — fire remote jobs down a
-    private ssh channel nothing else can contend with.
-  - [muzzle](https://github.com/mu-crew/muzzle) — a slot queue that stops the
-    agents' builds and test suites from eating the machine.
-  - [museum](https://github.com/mu-crew/museum) — append-only archive of
-    every agent session from every machine, searchable by agents.
-  - [tmux-session-picker](https://github.com/mu-crew/tmux-session-picker) —
-    one fzf popup for sessions, with agent state from murmur.
+  across all my machines.
 
 ## Notes
 
@@ -67,6 +55,9 @@ in a former life.
 
 ## Other tools
 
+- **[earq](https://github.com/martintrojer/earq)** — Headphone EQ that
+  learns your ears, and how you hear.
+
 - **[klik](https://github.com/martintrojer/klik)** — A typing-speed TUI
   that adapts to *you* — analyzes per-character miss rate and timing,
   then targets your weakest letters with practice words. Fork of `thokr`.
@@ -84,9 +75,6 @@ in a former life.
   Copy paths, URLs, SHAs and friends from a tmux pane with letter hints.
   Rust port of [tmux-fingers](https://github.com/Morantron/tmux-fingers);
   your config keeps working.
-
-- **[hexclack](https://github.com/martintrojer/hexclack)** — Drives the
-  Elgato Stream Deck Mini directly over USB and replaces the Elgato app.
 
 ## Older projects
 
