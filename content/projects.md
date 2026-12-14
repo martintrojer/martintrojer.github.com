@@ -24,8 +24,8 @@ in a former life.
   on smithay, plus [sway-ipc-oracle](https://github.com/swayward-wm/sway-ipc-oracle)
   conformance tests. Started as a fork of [niri](https://github.com/YaLTeR/niri).
 
-- **[mu-crew](https://github.com/mu-crew)** — A persistent crew of pi agents
-  across all my machines.
+- **[mu-crew](https://github.com/mu-crew)** — Give multi-agent coding crews
+  structure, verification gates, and durable history.
 
 ## Notes
 
